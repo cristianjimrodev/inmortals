@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Saves
+saves/
+src/data/saves/
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# Test previews
+test_style_preview*.png
